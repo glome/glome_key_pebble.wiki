@@ -1,8 +1,8 @@
 ### Architecture
 
-![Architecture](/glome/glome_key_pebble/wiki/simple_architecture.png)
+The architecture consists of 3 main entities:
 
-The system consists of 3 larger entities:
+  ![Architecture](/glome/glome_key_pebble/wiki/simple_architecture.png)
 
  * watchapp running on the Pebble watch
  * JS code running on a phone within the Pebble app's JS sandbox
