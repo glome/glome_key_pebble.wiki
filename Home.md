@@ -1,1 +1,10 @@
-Welcome to the glome_key_pebble wiki!
+### Architecture
+
+![Architecture](./simple_architecture.png)
+
+### 1st run flowchart
+
+### Communication protocol
+
+
+
